@@ -1,0 +1,29 @@
+# Python & virtual environment
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# Large dataset, local DB, and heavy model artifacts
+data/
+*.csv
+*.parquet
+*.db
+*.sqlite
+*.sqlite3
+models/*.joblib
+models/*.pkl
+models/*.h5
+
+# Keep metadata.json if you want small evaluation summary, or ignore generated outputs as preferred
+# !models/metadata.json
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

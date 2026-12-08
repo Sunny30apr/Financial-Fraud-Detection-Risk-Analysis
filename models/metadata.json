@@ -1,0 +1,22 @@
+{
+  "selected_model": "random_forest",
+  "threshold": 0.5499724726351899,
+  "test_precision": 0.9827586206896551,
+  "test_recall": 0.9827586206896551,
+  "test_f1": 0.9827586206896551,
+  "test_pr_auc": 0.9997077732320281,
+  "test_roc_auc": 0.9999996163637731,
+  "confusion_matrix": [
+    [
+      44941,
+      1
+    ],
+    [
+      1,
+      57
+    ]
+  ],
+  "test_rows": 45000,
+  "fraud_rate_in_sample": 0.00129,
+  "note": "Metrics are from a held-out test split of simulated PaySim data."
+}
