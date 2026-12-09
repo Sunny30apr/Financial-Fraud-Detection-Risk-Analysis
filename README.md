@@ -115,3 +115,9 @@ streamlit run app.py
 - **SHAP Interpretation Caution:** SHAP values show how features push the model's output score—they do not automatically prove real-world fraud or investigative culpability.
 - **Threshold Calibration & Drift Monitoring:** Decision cutoffs should be tuned using financial loss vs. investigator capacity costs, paired with ongoing data/prediction drift monitoring and automated tests for feature engineering and SQL queries.
 
+## 11. Business, Risk & Governance Takeaway
+
+- **False Positives vs. Missed Fraud Trade-Off:** Lowering the decision threshold catches more fraud (higher recall) but increases false positives, raising analyst review workload and customer friction. Raising the threshold reduces false alerts but risks missing high-impact fraud. Thresholds should be tuned using estimated loss-per-fraud vs. cost-per-alert.
+- **Model & Data Controls:** Pairing ML probabilities with deterministic balance/amount control checks, persistent SQLite audit logs (`model_version`, `control_flags`, `review_status`), and SHAP explanations supports auditability and human-in-the-loop triage.
+- **Production Readiness Requirements:** Before real-world banking deployment, additional controls are required—including transaction velocity/device telemetry, formal data/prediction drift thresholds, role-based access to audit logs, and periodic model re-validation.
+
